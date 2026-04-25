@@ -1,0 +1,6 @@
+{
+  "name": "OptimaSync MCDA",
+  "description": "Multi-criteria optimization tool for finding Pareto-optimal (compromise) solutions by filtering out dominated (agreement) alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
